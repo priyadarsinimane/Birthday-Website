@@ -21,3 +21,5 @@ No Node.js or build tools are required.
 Push the project to a GitHub repository, then open **Settings → Pages**. Choose **Deploy from a branch**, select `main` and `/ (root)`, and save.
 
 > Note: The password is a client-side surprise gate, not secure protection. Anyone who can inspect the published source can find the password and embedded photos.
+
+Website deployment update.
